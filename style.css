@@ -1,0 +1,114 @@
+.head {
+    border: solid;
+    padding: 25px 100px;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo_image {
+    position: absolute;
+  max-width: 65px;
+    transform: translate3d(0, -50%, 0);
+    cursor: pointer;
+}
+
+.logo_image:hover {
+    width: 65px;
+}
+
+.menu {
+    position: relative;
+}
+
+.menu_item {
+    margin-right: 40px;
+    padding: 2px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #212121;
+    font-weight: 700;
+}
+
+.menu_item:last-child {
+    margin-right: 0;
+}
+
+.menu_item:hover {
+    color: #fff;
+    background-color: forestgreen;
+}
+
+
+.block_1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.button {
+    width: 220px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+    text-transform: uppercase;
+    color: #fff;
+    border: solid 3px #fff;
+    margin-right: 25px;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+
+.infa{
+display: flex;
+justify-content: space-between;
+margin: 0 auto;
+
+}
+
+.ing_flowers{
+display: flex;
+justify-content: center;
+margin-top: 37px;
+
+}
+
+.about_1{
+    max-width: 750px;
+    margin-right: 200px
+}
+
+.ab1{
+    margin-left: 150px;
+}
+
+
+.p1{
+    text-align: center;
+}
+
+.headlist{
+    text-align: center;
+}
+
+
+
+.rosa {
+    margin-right: 40px;
+    padding: 2px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #212121;
+    font-weight: 700;
+}
+
+.rosa:hover {
+    color: #fff;
+    background-color: rgb(236, 120, 236);
+}
+
